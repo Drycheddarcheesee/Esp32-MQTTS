@@ -11,11 +11,11 @@ const char* password = "tupassword";
 // -----------------------------
 //  DATOS DEL BROKER HIVEMQ CLOUD
 // -----------------------------
-//  Estos datos los obtienes en tu cuenta HiveMQ Cloud (Cluster Overview)
-const char* mqtt_server   = "7142753e5c234bc1a928eaf96196ba34.s1.eu.hivemq.cloud";  // URL de cluster
+//  Estos datos los obtienes en tu cuenta HiveMQ Cloud 
+const char* mqtt_server   = ".hivemq.cloud";  // URL de cluster
 const int   mqtt_port     = 8883;                                                   // Puerto seguro (TLS)
-const char* mqtt_user     = "Manolo";                                              // Usuario MQTT del cluster
-const char* mqtt_pass     = "Manolo1$$$";                                          //  Contraseña MQTT del cluster
+const char* mqtt_user     = "el user de tu cluster";                                              // Usuario MQTT del cluster
+const char* mqtt_pass     = "Tu password de tu cluster";                                          //  Contraseña MQTT del cluster
 
 // -----------------------------
 //  CONFIGURACIÓN DE MQTT
